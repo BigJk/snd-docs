@@ -4,10 +4,6 @@ ESC/POS printers with a Wi-Fi or Ethernet interface can be used directly over th
 
 This works the same way on Windows, Linux, Mac, headless / Docker installations and Android. No printer driver, Windows print spooler, CUPS, manufacturer SDK, USB or Bluetooth connection is needed.
 
-:::note
-The `TCP Printing` type was added in v1.4.0, but v1.4.0 doesn't show it in the printer list yet. It is available in releases that include [BigJk/snd#98](https://github.com/BigJk/snd/pull/98).
-:::
-
 ## Requirements
 
 - A network ESC/POS printer that accepts **raw TCP** print jobs. This is often called `RAW`, `Port 9100` or `JetDirect` printing in the printer's manual or status sheet.
@@ -37,11 +33,11 @@ Width:    576
 
 The endpoint always contains the host and the port, separated by `:`.
 
-| Endpoint | Description |
-| --- | --- |
-| `192.168.1.100:9100` | IPv4 address and port |
+| Endpoint             | Description                                                        |
+| -------------------- | ------------------------------------------------------------------ |
+| `192.168.1.100:9100` | IPv4 address and port                                              |
 | `printer.local:9100` | Hostname and port (only works if your system can resolve the name) |
-| `[2001:db8::1]:9100` | IPv6 address in brackets and port |
+| `[2001:db8::1]:9100` | IPv6 address in brackets and port                                  |
 
 Port `9100` is the most common port for raw printing, but not every printer uses it. Check the manual or the status sheet of your printer.
 
