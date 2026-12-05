@@ -6,10 +6,12 @@ sidebar_position: 4
 
 The Android version of Sales & Dungeons can print directly to ESC/POS thermal printers. It does not use the Android system print dialog or a normal Android print queue. Instead, S&D renders the receipt and sends raw ESC/POS data to the printer.
 
-There are two Android printer types:
+There are two Android specific printer types:
 
 - `Android USB Printing`
 - `Android Bluetooth Printing`
+
+Network printers (Wi-Fi / Ethernet) can be used with the `TCP Printing` type, which works the same way as on desktop. See [Network / TCP Printing](/docs/printer/setup/tcp).
 
 ## Android USB Printing
 

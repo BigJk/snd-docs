@@ -30,6 +30,7 @@ The 80mm are bigger and more expensive but the bigger width can be very useful.
 
 - **USB**: **(Recommended)** The most common connection type. Most printer support it. Most of the time this will be the least hassle to get working.
 - **Serial**: Older printer often use this connection. You will need a USB to Serial adapter and the printer tend to have small buffer sizes. This means that prints can be **very** slow.
+- **Network (Wi-Fi / Ethernet)**: Printers that support raw TCP printing (often port 9100) can be used without any driver from all platforms, including Android. See [Network / TCP Printing](/docs/printer/setup/tcp).
 - **Bluetooth**: Sounds good on paper but can be a hassle to setup. The printer needs to be paired with your computer and this more often than not requires proprietary drivers. Seems to work the best on windows because drivers can be rare on linux/mac.
 
 ### Dots per line
