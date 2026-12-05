@@ -19,3 +19,7 @@ For Linux & Mac, it is recommended to start by trying the [CUPS](./cups) setup. 
 ## Android
 
 For Android, use [Android Printing](./android). The Android app can print directly to ESC/POS printers through USB or paired Bluetooth Classic SPP printers.
+
+## Network Printers (Wi-Fi / Ethernet)
+
+On all operating systems, including Android, network ESC/POS printers that support raw TCP printing can be used with [Network / TCP Printing](./tcp). No printer driver is needed.

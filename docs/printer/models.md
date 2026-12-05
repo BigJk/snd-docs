@@ -165,3 +165,19 @@ A cheap **DE-9 RS232-to-USB**, **DB-25 to DE-9 Adapter** and **DE-9 Null-Modem**
 ### Notes
 
 There is a android [NFC app](https://play.google.com/store/apps/details?id=com.sam4s.gcubenfc&hl=en_US) that can be used to configure the printer. This is needed to set the printer to ESC/POS mode and 203 DPI.
+
+## Epson TM-P80II
+
+- **Printer Width:** 576
+- **Printer Type:**
+  - **TCP Printing:** Endpoint=`<printer ip>:9100` over Wi-Fi ([Setup](/docs/printer/setup/tcp/)), tested on Windows and Android
+  - **Raw USB Printing:** Untested
+  - **Windows Direct Printing:** Untested
+  - **CUPS:** Untested
+- **Explicit Initialization:** On
+- **Force Standard Mode:** Off
+- **Cut After Printing:** On
+
+### Notes
+
+Tested with the Wi-Fi model (80mm paper, 203 DPI, automatic cutter) and `Lines After` set to 3.
